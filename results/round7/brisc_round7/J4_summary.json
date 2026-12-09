@@ -1,0 +1,98 @@
+{
+ "cascade_pass_level6": {
+  "gc": true,
+  "gc3": true,
+  "gcpp": true,
+  "occ": true
+ },
+ "removal_same_sign": [
+  {
+   "arm": "B_flip_w",
+   "class": "glioma",
+   "method": "mean",
+   "telea": 0.17533502076921706,
+   "other": -0.015409350796440907,
+   "same sign": false
+  },
+  {
+   "arm": "B_flip_w",
+   "class": "glioma",
+   "method": "blur",
+   "telea": 0.17533502076921706,
+   "other": -0.31123193809792044,
+   "same sign": false
+  },
+  {
+   "arm": "B_flip_w",
+   "class": "meningioma",
+   "method": "mean",
+   "telea": -4.9349386737493655,
+   "other": -2.806764757477341,
+   "same sign": true
+  },
+  {
+   "arm": "B_flip_w",
+   "class": "meningioma",
+   "method": "blur",
+   "telea": -4.9349386737493655,
+   "other": -0.5981359763319448,
+   "same sign": true
+  },
+  {
+   "arm": "B_flip_w",
+   "class": "pituitary",
+   "method": "mean",
+   "telea": -0.10732633650373172,
+   "other": -0.05658184753431646,
+   "same sign": true
+  },
+  {
+   "arm": "B_flip_w",
+   "class": "pituitary",
+   "method": "blur",
+   "telea": -0.10732633650373172,
+   "other": -0.07103320135354249,
+   "same sign": true
+  },
+  {
+   "arm": "full_flip_w",
+   "class": "meningioma",
+   "method": "mean",
+   "telea": -5.2773903698842926,
+   "other": -1.8041207075566457,
+   "same sign": true
+  },
+  {
+   "arm": "full_flip_w",
+   "class": "meningioma",
+   "method": "blur",
+   "telea": -5.2773903698842926,
+   "other": -0.37725301351043267,
+   "same sign": true
+  }
+ ],
+ "method_spearman": {
+  "blur": {
+   "blur": 1.0,
+   "mean": 0.5904,
+   "telea": 0.4437
+  },
+  "mean": {
+   "blur": 0.5904,
+   "mean": 1.0,
+   "telea": 0.76
+  },
+  "telea": {
+   "blur": 0.4437,
+   "mean": 0.76,
+   "telea": 1.0
+  }
+ },
+ "occ_images": 96,
+ "blur_sigma_px": 8.0,
+ "seeds": [
+  1337,
+  2024,
+  7
+ ]
+}

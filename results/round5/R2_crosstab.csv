@@ -1,0 +1,7 @@
+stratum,A true duplicate,B adjacent slice,C false alarm,not a hash candidate,embedding flag (cos>=0.95),total
+copy_plain,94,8,3,0,105,105
+copy_mirror,0,82,191,159,432,432
+patient_only,0,53,98,96,34,247
+related,0,4,8,6,13,18
+unlinked,0,7,37,154,36,198
+all,94,154,337,415,620,1000
