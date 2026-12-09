@@ -1,0 +1,15 @@
+stratum,estimate,images,dice,lo,hi
+copy_plain,half 1,53,0.0658,0.025,0.1167
+copy_plain,half 2,52,0.0368,0.0157,0.0611
+copy_plain,equal-weight estimator,105,0.0513,0.0285,0.0802
+copy_mirror,half 1,207,0.0094,0.0003,0.0218
+copy_mirror,half 2,225,0.0308,0.0185,0.0451
+copy_mirror,equal-weight estimator,432,0.0201,0.0121,0.0295
+patient_only,half 1,130,0.0045,-0.011,0.0206
+patient_only,half 2,117,0.0292,-0.0036,0.0641
+patient_only,equal-weight estimator,247,0.0168,-0.0009,0.0369
+unlinked,glioma,27,-0.03,-0.0545,-0.0073
+unlinked,meningioma,26,-0.0247,-0.0772,0.0193
+unlinked,pituitary,7,-0.0325,-0.0947,0.0209
+unlinked,unweighted mean,60,-0.028,-0.0526,-0.0047
+unlinked,reweighted to linked class mix,60,-0.0291,-0.0596,-0.0007

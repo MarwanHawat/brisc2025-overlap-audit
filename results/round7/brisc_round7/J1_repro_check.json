@@ -1,0 +1,9 @@
+{
+ "minutes": 8.982408881187439,
+ "gpu": "Tesla T4",
+ "v6_gpu": "Tesla T4",
+ "same_rows": true,
+ "max_abs_dprob": 0.0,
+ "same_class": 1.0,
+ "max_abs_ddice": 0.0
+}

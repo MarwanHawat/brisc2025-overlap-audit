@@ -1,0 +1,219 @@
+{
+  "generated": "2026-12-06 22:53:10",
+  "n_boot": 10000,
+  "boot_seed": 20261015,
+  "checks": {
+    "A0 the two manifests list the same images in the same order": true,
+    "A0 1,000 test images, 860 with a mask": true,
+    "A0 Dice is defined exactly on the tumour images (segmenting arms)": true,
+    "A0 explanation tables found for the clean replicate (3 seeds)": true,
+    "A1 no group spans two randomisation halves": true,
+    "A1 the frozen families have 5 primary and 27 secondary rows": true,
+    "A1 primary CI bounds within 0.005 of the manuscript": false,
+    "A2 every linked test image belongs to a group with training relatives": true,
+    "A2 the halves of the test images equal the halves of their training groups": true,
+    "A2 the randomisation statistic equals the A1 estimate at the observed assignment": true,
+    "A3 Table 3 values reproduced (|diff| < 0.0006)": "False",
+    "A4 the pre-specified H2 and H3 estimates are reproduced (|diff| < 0.001)": "False",
+    "A5 orientation table written": true
+  },
+  "arms": {
+    "B_flip_cls": [
+      7,
+      1337,
+      2024
+    ],
+    "B_flip_effb0": [
+      7,
+      1337,
+      2024
+    ],
+    "B_flip_film": [
+      7,
+      1337,
+      2024
+    ],
+    "B_flip_film_w": [
+      7,
+      1337,
+      2024
+    ],
+    "B_flip_p1": [
+      7,
+      1337,
+      2024
+    ],
+    "B_flip_placebo": [
+      7,
+      1337,
+      2024
+    ],
+    "B_flip_rep": [
+      1337
+    ],
+    "B_flip": [
+      7,
+      1337,
+      2024
+    ],
+    "B_flip_seg": [
+      7,
+      1337,
+      2024
+    ],
+    "B_flip_swint": [
+      7,
+      1337,
+      2024
+    ],
+    "B_flip_unet": [
+      7,
+      1337,
+      2024
+    ],
+    "B_flip_w": [
+      7,
+      1337,
+      2024
+    ],
+    "Fm_flip": [
+      7,
+      1337,
+      2024
+    ],
+    "X1_flip_rep": [
+      1337
+    ],
+    "X1_flip": [
+      7,
+      1337,
+      2024
+    ],
+    "X1_flip_w": [
+      7,
+      1337,
+      2024
+    ],
+    "X1_noflip": [
+      7,
+      1337,
+      2024
+    ],
+    "X2_flip_rep": [
+      1337
+    ],
+    "X2_flip": [
+      7,
+      1337,
+      2024
+    ],
+    "X2_flip_w": [
+      7,
+      1337,
+      2024
+    ],
+    "X2_noflip": [
+      7,
+      1337,
+      2024
+    ],
+    "full_flip_cls": [
+      7,
+      1337,
+      2024
+    ],
+    "full_flip_effb0": [
+      7,
+      1337,
+      2024
+    ],
+    "full_flip_rep": [
+      1337
+    ],
+    "full_flip": [
+      7,
+      1337,
+      2024
+    ],
+    "full_flip_seg": [
+      7,
+      1337,
+      2024
+    ],
+    "full_flip_swint": [
+      7,
+      1337,
+      2024
+    ],
+    "full_flip_unet": [
+      7,
+      1337,
+      2024
+    ],
+    "full_flip_w": [
+      7,
+      1337,
+      2024
+    ],
+    "XO_unexposed": [
+      7,
+      1337,
+      2024
+    ],
+    "XO_exposed": [
+      7,
+      1337,
+      2024
+    ]
+  },
+  "explanation_tables": [
+    "B_flip_effb0_s1337",
+    "B_flip_effb0_s2024",
+    "B_flip_effb0_s7",
+    "B_flip_film_w_s1337",
+    "B_flip_film_w_s2024",
+    "B_flip_film_w_s7",
+    "B_flip_p1_s1337",
+    "B_flip_p1_s2024",
+    "B_flip_p1_s7",
+    "B_flip_swint_s1337",
+    "B_flip_swint_s2024",
+    "B_flip_swint_s7",
+    "B_flip_w_s1337",
+    "B_flip_w_s2024",
+    "B_flip_w_s7",
+    "X1_flip_w_s1337",
+    "X1_flip_w_s2024",
+    "X1_flip_w_s7",
+    "X2_flip_w_s1337",
+    "X2_flip_w_s2024",
+    "X2_flip_w_s7",
+    "full_flip_effb0_s1337",
+    "full_flip_effb0_s2024",
+    "full_flip_effb0_s7",
+    "full_flip_swint_s1337",
+    "full_flip_swint_s2024",
+    "full_flip_swint_s7",
+    "full_flip_w_s1337",
+    "full_flip_w_s2024",
+    "full_flip_w_s7"
+  ],
+  "files": [
+    "A1_corrected_all_rows.csv",
+    "A2_balance.csv",
+    "A2_randomisation_test.csv",
+    "A3_evaluations.csv",
+    "A3_exposure_by_class.csv",
+    "A3_headroom.csv",
+    "A3_tumour_contrasts.csv",
+    "A4_explanations_corrected.csv",
+    "A5_orientation_vs_source.csv",
+    "A9_summary.json",
+    "B1_summary.json",
+    "brisc_round4_results.zip",
+    "per_image_all_runs.csv.gz",
+    "rotation_twins.csv",
+    "runs_trace.csv",
+    "twin_mask_dice.csv"
+  ]
+}

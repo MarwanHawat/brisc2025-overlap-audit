@@ -1,0 +1,22 @@
+{
+ "checks": {
+  "J2 the 3-seed analysis recomputed here equals v6's round-4 table (|diff| < 1e-9)": true,
+  "J2 the 7-seed analysis has 7 seeds for every primary endpoint": true,
+  "J2 the new-seed analysis has 4 seeds for every primary endpoint": true,
+  "J3 best- and last-epoch analyses cover the same endpoints": true
+ },
+ "parts": {
+  "train": false,
+  "xai": false,
+  "stats": true
+ },
+ "v6_file": "/content/drive/MyDrive/Colab Notebooks/BRISC_contamination_controlled_multitask_v6.ipynb",
+ "extra_seeds": [
+  11,
+  42,
+  101,
+  2027
+ ],
+ "minutes": 1.6,
+ "utc": "2026-12-07 18:29:47"
+}

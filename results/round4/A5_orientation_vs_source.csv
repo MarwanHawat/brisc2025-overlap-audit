@@ -1,0 +1,8 @@
+split,label,identity,mirror,All
+test,glioma,57,160,217
+test,meningioma,26,133,159
+test,pituitary,62,218,280
+train,glioma,101,868,969
+train,meningioma,568,467,1035
+train,pituitary,711,657,1368
+All,,1525,2503,4028
