@@ -1,36 +1,54 @@
 # BRISC 2025 train–test overlap audit
 
-Analysis notebooks for the article:
+Code, per-image predictions and groups of related images for the article:
 
-> Alhawat, M.; Al Hassan, A.; Mouhamadou, M.; Esper, P.; Habib, M.; Hage-Diab, A.; Kanaan, M.; Diab, A. *Toward Reliable Evaluation of Brain Tumor AI: Hidden Train-Test Overlap in the BRISC 2025 MRI Benchmark.* Submitted to *Brain Sciences* (MDPI), 2026.
+> Alhawat, M.; Al Hassan, A.; Mouhamadou, M.; Esper, P.; Habib, M.; Hage-Diab, A.; Kanaan, M.; Diab, A. *Removing Leaked Test Images Can Miss the Effect of Data Leakage: Five Audits Compared on Brain Tumor MRI.* Manuscript prepared for *Bioengineering* (MDPI), 2026.
 
-The study searched every official BRISC 2025 test image for relatives in the training set: plain copies, mirror-image copies, near-duplicates and slices of the same patient. It then measured how much training on these relatives raises classification and segmentation scores, using a randomized crossover design. No MRI image is redistributed here.
+Of the 1,000 official BRISC 2025 test images, 802 have a relative in the training set: a copy, a mirror-image copy, a near-duplicate or another slice of the same patient. The study applies five audits of this leakage to the same trained networks and checks three of them on models that saw no relatives. It repeats the comparison on the figshare dataset, where exposure to other slices of a test patient was assigned at random. No MRI collection is redistributed here.
+
+## What the repository is for
+
+1. **Overlap-free splits of BRISC 2025.** `data/brisc_overlap_groups.csv` assigns each of the 6,000 images to one of 1,835 groups of related images and names the figshare patient of 4,028 of them. Keep whole groups together when you split.
+2. **All statistics without a GPU.** `notebooks/BRISC_reanalysis_five_audits.ipynb` recomputes the audits, tables and figures from the stored predictions in a few minutes.
+3. **The full study.** The training notebooks download the public datasets, search for related images, train every model and store its predictions.
 
 ## Notebooks
 
 | Notebook | What it does |
 |---|---|
-| `notebooks/BRISC_contamination_controlled_multitask_v3.ipynb` | Main analysis, rounds 1–3, saved with its outputs. It downloads the public datasets, audits the official split, builds the groups of related images, trains every model (three seeds) and computes the pre-specified analyses and the explanation tests. |
-| `notebooks/BRISC_round4_addendum.ipynb` | Round 4, with no training. It recomputes the corrected statistics behind the appendix tables of the article from the per-image predictions that the main notebook saves. |
+| `BRISC_reanalysis_five_audits.ipynb` | Statistics, tables and figures of the article from the files in `data/`. No training. Start here. |
+| `BRISC_contamination_controlled_multitask_v6.ipynb` | Main notebook: data audit, groups of related images, training of the BRISC models with three seeds (second training, November and December 2026), and the frozen analysis. |
+| `BRISC_v7_addon_on_top_of_v6.ipynb` | Four more seeds, and the check of the epoch selection. |
+| `BRISC_v9_addon_on_top_of_v6.ipynb` | Crossover with redrawn halves (this includes version 8), and the figshare study. |
+| `BRISC_contamination_controlled_multitask_v3.ipynb`, `BRISC_round4_addendum.ipynb` | First training of October 2026, saved with its outputs. Its models and predictions were lost. The article gives its estimates in Table A2 only. |
 
-Both notebooks are saved here with their outputs. They can also be opened in Google Colab:
+The training notebooks run on Google Colab with a GPU and Google Drive, in the order v6, v7, v9. They were saved with their outputs. Some checks in v6, v7 and v9 are marked `[FAIL]`. They compare the second training with stored values of the first training or of an earlier draft, ask whether a repeated run is identical to the original, or count contrasts that do not exist for the added seeds. They do not point to an error in the analysis. The notebooks also hold analyses for other questions (network design, saliency maps, images from another source), which are not part of the article.
 
-- Main analysis (v3): https://colab.research.google.com/drive/173TnsBCNK6k1ESjvkqsqGRdK0NhFYEGS?usp=sharing
-- Round 4 addendum: https://colab.research.google.com/drive/1YLhknjPjzzMe_m2NSakqEOAz9OGWMern?usp=sharing
+## Data files
 
-Run the main notebook first. The round-4 notebook reads the main notebook's saved run folders (`MyDrive/brisc_runs`) from Google Drive.
+`data/` holds the per-image predictions of all 92 models of the study, the groups of related images, the randomized halves and a few small tables. `data/README.md` explains every file and column. `results_frozen_analysis/` holds the tables written by v7 and v9, and `results_reanalysis/` those written by the re-analysis notebook, which recomputes the former and stops if any value differs.
 
 ## Data sources
 
-- BRISC 2025, Kaggle `briscdataset/brisc2025`, (https://www.kaggle.com/datasets/briscdataset/brisc2025),
-- Figshare brain tumor dataset, (https://figshare.com/articles/dataset/brain_tumor_dataset/1512427).
+- BRISC 2025, Kaggle `briscdataset/brisc2025`: https://doi.org/10.34740/KAGGLE/DS/7632487; data descriptor: https://doi.org/10.1038/s41597-026-06753-y (CC BY 4.0). The ten example images in `figures/crops/` come from this dataset.
+- figshare brain tumor dataset: https://doi.org/10.6084/m9.figshare.1512427 (CC BY 4.0).
+- Published audit used in Section 3.7: A. M. Nasir Uddin, https://github.com/nasir-uddin-66/Brain-Tumor-Leakage-Audit (MIT License, Copyright (c) 2026 Ali Mohammad Nasir Uddin), commit 89c53eb; article: https://doi.org/10.1007/s10278-026-02489-8.
 
 ## Environment
 
-Google Colab with one NVIDIA Tesla T4 GPU; Python 3.13.15, PyTorch 2.11.0 (CUDA 13.0), NumPy 2.1.3, pandas 2.2.3, SciPy 1.16.3, scikit-learn 1.6.1, OpenCV 4.14.0.
+- Training: Google Colab, one NVIDIA Tesla T4 GPU, Python 3.13.16, PyTorch 2.14.1 (CUDA 13.0). The first training of October 2026 used PyTorch 2.11.0.
+- Re-analysis: any recent Python with the packages in `requirements.txt`; no GPU.
 
-## Licence
+Training is not fully reproducible. Of 17 BRISC runs repeated with the same seed, four gave identical predictions; in the other 13, the predicted class agreed for 94.0% to 99.4% of the test images. The re-analysis starts from the stored predictions and gives the same numbers on every run.
+
+## License
+
+MIT (see `LICENSE`). The example images in `figures/crops/` belong to BRISC 2025 (CC BY 4.0), and the two `published_audit_*` tables come from the repository of A. M. Nasir Uddin (MIT License).
+
+## How to cite
+
+Please cite the article above.
 
 ## Contact
 
-Marwan Alhawat (51630914@students.liu.edu.lb) and Ahmad Al Hassan (92110021@students.liu.edu.lb), Lebanese International University.
+Ahmad Diab (ahmad.diab@liu.edu.lb), School of Engineering, Lebanese International University, Beirut, Lebanon.

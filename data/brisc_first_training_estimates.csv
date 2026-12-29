@@ -1,0 +1,43 @@
+key,comparison,endpoint,images,groups,estimate,lo,hi,df,mde,p,adjusted_p_or_q
+P1,"Crossover, plain copies",Dice,105,85,0.0457,0.0154,0.076,24.9289,0.0412,0.0047,0.0187
+P2,"Crossover, mirror-image copies",Dice,432,179,0.019,0.0077,0.0303,22.3182,0.0153,0.0020,0.0101
+P3,"Crossover, plain copies",Log probability,105,85,0.3283,0.0316,0.625,29.3764,0.4066,0.0313,0.0625
+P4,"Crossover, mirror-image copies",Log probability,432,179,0.2829,0.023,0.5427,179.4843,0.3689,0.0331,0.0625
+P5,Size-matched minus clean,Dice,860,355,0.0214,0.0062,0.0367,45.3327,0.0212,0.0070,0.0209
+S01,Standard minus clean,Macro-F1,1000,491,0.0574,0.037,0.0778,47.7347,0.0284,0.0000,0.0
+S02,Standard minus clean,Dice,860,355,0.0927,0.0765,0.1089,249.5687,0.0230,0.0000,0.0
+S03,Standard minus clean,Log probability,1000,491,0.3113,0.1786,0.4441,87.2096,0.1871,0.0000,0.0001
+S04,"Crossover, same-patient slices",Dice,247,107,0.015,-0.0106,0.0407,35.7032,0.0355,0.2428,0.43
+S05,"Crossover, same-patient slices",Log probability,247,107,0.146,-0.0282,0.3203,48.3064,0.2429,0.0985,0.2365
+S06,"Crossover, near-duplicates",Dice,16,15,0.0035,-0.0269,0.0338,15.9979,0.0401,0.8127,0.844
+S07,"Crossover, near-duplicates",Log probability,18,17,0.1104,-0.2054,0.4261,7.1472,0.3757,0.4369,0.5618
+S08,"Crossover, plain copies",Share correct,105,85,0.0568,0.0125,0.1011,80.9234,0.0624,0.0126,0.0484
+S09,"Crossover, mirror-image copies",Share correct,432,179,0.0393,0.011,0.0677,169.0816,0.0402,0.0068,0.0307
+S10,"Crossover, same-patient slices",Share correct,247,107,0.0345,-0.0065,0.0754,14.5036,0.0536,0.0926,0.2365
+S11,Flip x mirror interaction,Dice,537,260,0.0033,-0.0409,0.0474,3.9646,0.0444,0.8474,0.8474
+S12,Flip x mirror interaction,Log probability,537,260,0.1033,-0.083,0.2896,48.9452,0.2598,0.2707,0.43
+S13,"Crossover without flip, plain copies",Dice,105,85,0.0451,0.0165,0.0737,28.3647,0.0391,0.0031,0.0168
+S14,"Crossover without flip, mirror-image copies",Dice,432,179,0.0152,0.0054,0.025,57.6595,0.0137,0.0029,0.0168
+S15,FiLM minus shuffled-plane control,Macro-F1,1000,491,0.011,-0.016,0.0381,3.4968,0.0258,0.3051,0.4514
+S16,FiLM minus shuffled-plane control,Dice,860,355,0.0045,-0.0033,0.0124,89.0394,0.0111,0.2556,0.43
+S17,FiLM minus no conditioning,Macro-F1,1000,491,0.0091,-0.0139,0.0321,3.5323,0.0220,0.3177,0.4514
+S18,FiLM minus no conditioning,Dice,860,355,0.0074,-0.0069,0.0216,5.3043,0.0158,0.2459,0.43
+S19,Shuffled-plane control minus no conditioning,Macro-F1,1000,491,-0.0019,-0.0108,0.007,69.6327,0.0125,0.6711,0.7541
+S20,Shuffled-plane control minus no conditioning,Dice,860,355,0.0028,-0.0167,0.0224,3.6790,0.0190,0.6983,0.7541
+S21,Joint minus segmentation-only (clean set),Dice,860,355,-0.0169,-0.0297,-0.0042,8.8540,0.0157,0.0149,0.0504
+S22,Joint minus classification-only (clean set),Macro-F1,1000,491,0.0151,-0.0356,0.0658,2.6319,0.0412,0.3889,0.5251
+S23,Joint minus segmentation-only (standard set),Dice,860,355,-0.0026,-0.0134,0.0083,3.6878,0.0106,0.5372,0.6593
+S24,Joint minus classification-only (standard set),Macro-F1,1000,491,0.0096,-0.0032,0.0225,3.8282,0.0128,0.1051,0.2365
+S25,Size-matched minus clean,Macro-F1,1000,491,0.0056,-0.0192,0.0305,5.9742,0.0284,0.5987,0.7028
+S26,Earlier design minus our network (clean set),Macro-F1,1000,491,-0.0077,-0.0186,0.0033,37.0585,0.0152,0.1650,0.3427
+S27,Earlier design minus our network (clean set),Dice,860,355,-0.0206,-0.041,-0.0003,5.5992,0.0229,0.0474,0.1421
+N1,"Crossover models, unlinked images",Dice,60,55,-0.0029,-0.0687,0.063,6.0385,0.0755,0.9192,
+N2,"Crossover models, unlinked images",Log probability,198,189,-0.0157,-0.0862,0.0548,20.7249,0.0949,0.6479,
+N3,"Crossover models, unlinked images",Share correct,198,189,-0.0051,-0.0246,0.0145,10.2012,0.0247,0.5785,
+N4,"Crossover without flip, unlinked images",Dice,60,55,0.0194,-0.0113,0.0501,23.0306,0.0416,0.2038,
+N5,"Crossover without flip, unlinked images",Log probability,198,189,0.0552,-0.0335,0.144,95.0956,0.1252,0.2194,
+R1,EfficientNet-B0: standard minus clean,Macro-F1,1000,491,0.09,0.061,0.1191,11.0539,0.0370,0.0000,0.0
+R2,Swin-T: standard minus clean,Macro-F1,1000,491,0.0616,0.0385,0.0847,21.6636,0.0312,0.0000,0.0
+R3,U-Net: standard minus clean,Dice,860,355,0.1693,0.1429,0.1957,291.3583,0.0375,0.0000,0.0
+R4,"Our network, classification only: standard minus clean",Macro-F1,1000,491,0.0629,0.0203,0.1054,4.3237,0.0442,0.0141,0.0141
+R5,"Our network, segmentation only: standard minus clean",Dice,860,355,0.0783,0.0638,0.0929,150.8315,0.0207,0.0000,0.0

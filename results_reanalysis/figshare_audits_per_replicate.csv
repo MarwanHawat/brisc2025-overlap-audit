@@ -1,0 +1,271 @@
+audit,condition,endpoint,scoring,replicate,estimate
+E1,leakage,accuracy,pooled,1,0.034711639901535585
+E1,leakage,accuracy,pooled,2,0.035044764672045314
+E1,leakage,accuracy,pooled,3,0.018193583338349528
+E1,leakage,accuracy,pooled,4,0.023278518473319743
+E1,leakage,accuracy,pooled,5,0.06729867541905987
+E2,leakage,accuracy,pooled,1,0.054092420911294584
+E2,leakage,accuracy,pooled,2,0.05258808724832214
+E2,leakage,accuracy,pooled,3,0.02700675168792199
+E2,leakage,accuracy,pooled,4,0.03350124486132826
+E2,leakage,accuracy,pooled,5,0.10041402864369371
+E1,null,accuracy,pooled,1,0.027619856992146308
+E1,null,accuracy,pooled,2,-0.00920367557043622
+E1,null,accuracy,pooled,3,-0.02642508878589067
+E1,null,accuracy,pooled,4,-0.0008847667571773021
+E1,null,accuracy,pooled,5,0.049686437697808006
+E2,null,accuracy,pooled,1,0.040231303997084286
+E2,null,accuracy,pooled,2,-0.013854865771812086
+E2,null,accuracy,pooled,3,-0.03943843103633047
+E2,null,accuracy,pooled,4,-0.0033234902437612197
+E2,null,accuracy,pooled,5,0.07400963381824627
+E3,leakage,accuracy,pooled,1,0.03340757238307346
+E3,leakage,accuracy,pooled,2,0.011135857461024523
+E3,leakage,accuracy,pooled,3,0.0378619153674834
+E3,leakage,accuracy,pooled,4,0.03786191536748329
+E3,leakage,accuracy,pooled,5,0.0044543429844098315
+E4,leakage,accuracy,pooled,1,0.022271714922048935
+E4,leakage,accuracy,pooled,2,0.020044543429844075
+E4,leakage,accuracy,pooled,3,0.031180400890868598
+E4,leakage,accuracy,pooled,4,0.031180400890868598
+E4,leakage,accuracy,pooled,5,0.0044543429844098315
+E5,leakage,accuracy,pooled,1,0.033761110103391986
+E5,leakage,accuracy,pooled,2,0.05330749819754867
+E5,leakage,accuracy,pooled,3,0.04991169977924945
+E5,leakage,accuracy,pooled,4,0.04278494248867201
+E5,leakage,accuracy,pooled,5,0.013333333333333334
+E5 offset,null,accuracy,pooled,1,0.006578947368421052
+E5 offset,null,accuracy,pooled,2,-0.039735099337748346
+E5 offset,null,accuracy,pooled,3,-0.006756756756756757
+E5 offset,null,accuracy,pooled,4,0.0
+E5 offset,null,accuracy,pooled,5,0.046052631578947366
+E5 minus E1,leakage,accuracy,pooled,1,-0.0009505297981435984
+E5 minus E1,leakage,accuracy,pooled,2,0.018262733525503352
+E5 minus E1,leakage,accuracy,pooled,3,0.03171811644089992
+E5 minus E1,leakage,accuracy,pooled,4,0.01950642401535227
+E5 minus E1,leakage,accuracy,pooled,5,-0.053965342085726536
+E1,leakage,accuracy,class-balanced,1,0.026201641877393822
+E1,leakage,accuracy,class-balanced,2,0.023400594289769594
+E1,leakage,accuracy,class-balanced,3,0.016325271064213442
+E1,leakage,accuracy,class-balanced,4,0.02088669495072093
+E1,leakage,accuracy,class-balanced,5,0.07362000834599858
+E2,leakage,accuracy,class-balanced,1,0.03925014337811983
+E2,leakage,accuracy,class-balanced,2,0.03526894985782029
+E2,leakage,accuracy,class-balanced,3,0.024266201685556522
+E2,leakage,accuracy,class-balanced,4,0.031087253789531883
+E2,leakage,accuracy,class-balanced,5,0.11174872591614878
+E1,null,accuracy,class-balanced,1,0.022255106513727307
+E1,null,accuracy,class-balanced,2,-0.027613306208667088
+E1,null,accuracy,class-balanced,3,-0.04011165753766355
+E1,null,accuracy,class-balanced,4,-0.02314612287482598
+E1,null,accuracy,class-balanced,5,0.05497770060982221
+E2,null,accuracy,class-balanced,1,0.03358139185924747
+E2,null,accuracy,class-balanced,2,-0.04109595507851323
+E2,null,accuracy,class-balanced,3,-0.059095373055328526
+E2,null,accuracy,class-balanced,4,-0.032224840708737025
+E2,null,accuracy,class-balanced,5,0.0835203784670663
+E3,leakage,accuracy,class-balanced,1,0.056478842045852407
+E3,leakage,accuracy,class-balanced,2,0.028791678276214427
+E3,leakage,accuracy,class-balanced,3,0.05193242409737253
+E3,leakage,accuracy,class-balanced,4,0.05280474765010845
+E3,leakage,accuracy,class-balanced,5,0.009870377911615047
+E4,leakage,accuracy,class-balanced,1,0.0421039596297329
+E4,leakage,accuracy,class-balanced,2,0.03305303717674857
+E4,leakage,accuracy,class-balanced,3,0.041623145746857104
+E4,leakage,accuracy,class-balanced,4,0.05129776882354198
+E4,leakage,accuracy,class-balanced,5,0.007745175786412872
+E5,leakage,accuracy,class-balanced,1,0.04321752583513579
+E5,leakage,accuracy,class-balanced,2,0.07318013841986444
+E5,leakage,accuracy,class-balanced,3,0.062429326618456085
+E5,leakage,accuracy,class-balanced,4,0.062446717817561816
+E5,leakage,accuracy,class-balanced,5,0.016571969696969696
+E5 offset,null,accuracy,class-balanced,1,0.030754767660488857
+E5 offset,null,accuracy,class-balanced,2,-0.02666666666666667
+E5 offset,null,accuracy,class-balanced,3,-0.01075268817204301
+E5 offset,null,accuracy,class-balanced,4,0.006725146198830409
+E5 offset,null,accuracy,class-balanced,5,0.03641679957469431
+E5 minus E1,leakage,accuracy,class-balanced,1,0.017015883957741965
+E5 minus E1,leakage,accuracy,class-balanced,2,0.04977954413009485
+E5 minus E1,leakage,accuracy,class-balanced,3,0.04610405555424264
+E5 minus E1,leakage,accuracy,class-balanced,4,0.041560022866840886
+E5 minus E1,leakage,accuracy,class-balanced,5,-0.05704803864902888
+E1,leakage,dice,pooled,1,0.06688003312836632
+E1,leakage,dice,pooled,2,0.017133441764825785
+E1,leakage,dice,pooled,3,0.027363561430867156
+E1,leakage,dice,pooled,4,0.0018442825969988696
+E1,leakage,dice,pooled,5,0.01681976004659458
+E2,leakage,dice,pooled,1,0.1086755185506869
+E2,leakage,dice,pooled,2,0.024716350183281815
+E2,leakage,dice,pooled,3,0.038276440757407104
+E2,leakage,dice,pooled,4,-0.004603992562427633
+E2,leakage,dice,pooled,5,0.02355157384427751
+E1,null,dice,pooled,1,0.05501464984903304
+E1,null,dice,pooled,2,-0.015182128159774155
+E1,null,dice,pooled,3,-0.014213002136253539
+E1,null,dice,pooled,4,-0.028515025694409113
+E1,null,dice,pooled,5,0.01014151958898779
+E2,null,dice,pooled,1,0.0914261981455838
+E2,null,dice,pooled,2,-0.023897924197597925
+E2,null,dice,pooled,3,-0.02328387037981458
+E2,null,dice,pooled,4,-0.05029649646674174
+E2,null,dice,pooled,5,0.013292226501430167
+E3,leakage,dice,pooled,1,0.030686345267190385
+E3,leakage,dice,pooled,2,0.03238410327608443
+E3,leakage,dice,pooled,3,0.025969439438691455
+E3,leakage,dice,pooled,4,0.046056548610561965
+E3,leakage,dice,pooled,5,0.02069805297307792
+E4,leakage,dice,pooled,1,0.03180966623187609
+E4,leakage,dice,pooled,2,0.030651451073968605
+E4,leakage,dice,pooled,3,0.027109200816771595
+E4,leakage,dice,pooled,4,0.03729913585958278
+E4,leakage,dice,pooled,5,0.02893987768340056
+E5,leakage,dice,pooled,1,0.025135166301173587
+E5,leakage,dice,pooled,2,0.027381424926519415
+E5,leakage,dice,pooled,3,0.05578931957068
+E5,leakage,dice,pooled,4,0.052220673592236574
+E5,leakage,dice,pooled,5,0.04322966886367523
+E5 offset,null,dice,pooled,1,0.027939572397276374
+E5 offset,null,dice,pooled,2,-0.006337586642298476
+E5 offset,null,dice,pooled,3,0.01809296006890567
+E5 offset,null,dice,pooled,4,-0.01590488191489895
+E5 offset,null,dice,pooled,5,0.019392925921190338
+E5 minus E1,leakage,dice,pooled,1,-0.041744866827192736
+E5 minus E1,leakage,dice,pooled,2,0.01024798316169363
+E5 minus E1,leakage,dice,pooled,3,0.028425758139812844
+E5 minus E1,leakage,dice,pooled,4,0.050376390995237705
+E5 minus E1,leakage,dice,pooled,5,0.02640990881708065
+E1,leakage,dice,class-balanced,1,0.04924514171604466
+E1,leakage,dice,class-balanced,2,0.011754959619509897
+E1,leakage,dice,class-balanced,3,0.015303103890963676
+E1,leakage,dice,class-balanced,4,-0.0051755748635109455
+E1,leakage,dice,class-balanced,5,0.0126261037472023
+E2,leakage,dice,class-balanced,1,0.07344486163493671
+E2,leakage,dice,class-balanced,2,0.017756187559381426
+E2,leakage,dice,class-balanced,3,0.02302102741685937
+E2,leakage,dice,class-balanced,4,-0.007389068686800781
+E2,leakage,dice,class-balanced,5,0.019215219991613314
+E1,null,dice,class-balanced,1,0.03987799205970577
+E1,null,dice,class-balanced,2,-0.007482184466241604
+E1,null,dice,class-balanced,3,-0.01422220528582352
+E1,null,dice,class-balanced,4,-0.030173676383111858
+E1,null,dice,class-balanced,5,0.00291551640305876
+E2,null,dice,class-balanced,1,0.059337088680677365
+E2,null,dice,class-balanced,2,-0.01131623530254052
+E2,null,dice,class-balanced,3,-0.021268248107333333
+E2,null,dice,class-balanced,4,-0.04479497531900467
+E2,null,dice,class-balanced,5,0.004501639208890203
+E3,leakage,dice,class-balanced,1,0.023231788341285475
+E3,leakage,dice,class-balanced,2,0.024742908360562477
+E3,leakage,dice,class-balanced,3,0.02375257241391615
+E3,leakage,dice,class-balanced,4,0.03708278451558811
+E3,leakage,dice,class-balanced,5,0.01674632655369268
+E4,leakage,dice,class-balanced,1,0.024553185989129367
+E4,leakage,dice,class-balanced,2,0.023660089229535552
+E4,leakage,dice,class-balanced,3,0.026078579013899095
+E4,leakage,dice,class-balanced,4,0.03201470942942786
+E4,leakage,dice,class-balanced,5,0.01933238757785416
+E5,leakage,dice,class-balanced,1,0.01711296901706516
+E5,leakage,dice,class-balanced,2,0.019824945520538005
+E5,leakage,dice,class-balanced,3,0.04657414651537637
+E5,leakage,dice,class-balanced,4,0.037439150485606074
+E5,leakage,dice,class-balanced,5,0.031879333713745114
+E5 offset,null,dice,class-balanced,1,0.02369859766946203
+E5 offset,null,dice,class-balanced,2,-0.0024560703562967723
+E5 offset,null,dice,class-balanced,3,0.013023801319167734
+E5 offset,null,dice,class-balanced,4,-0.01246996339661074
+E5 offset,null,dice,class-balanced,5,0.012801745249414997
+E5 minus E1,leakage,dice,class-balanced,1,-0.0321321726989795
+E5 minus E1,leakage,dice,class-balanced,2,0.008069985901028108
+E5 minus E1,leakage,dice,class-balanced,3,0.031271042624412694
+E5 minus E1,leakage,dice,class-balanced,4,0.04261472534911702
+E5 minus E1,leakage,dice,class-balanced,5,0.019253229966542815
+E1,leakage,logp,pooled,1,0.17574800178515118
+E1,leakage,logp,pooled,2,0.21342475682059306
+E1,leakage,logp,pooled,3,0.10373840712236601
+E1,leakage,logp,pooled,4,0.10168782560426304
+E1,leakage,logp,pooled,5,0.6018700650881157
+E2,leakage,logp,pooled,1,0.2730781604830393
+E2,leakage,logp,pooled,2,0.32063087246910066
+E2,leakage,logp,pooled,3,0.15468845597029893
+E2,leakage,logp,pooled,4,0.14132870160376504
+E2,leakage,logp,pooled,5,0.8993615110078558
+E1,null,logp,pooled,1,-0.07082072397740286
+E1,null,logp,pooled,2,-0.11741795129044813
+E1,null,logp,pooled,3,-0.20094631411155142
+E1,null,logp,pooled,4,-0.1457800290307844
+E1,null,logp,pooled,5,0.42734693799493667
+E2,null,logp,pooled,1,-0.11369166514191281
+E2,null,logp,pooled,2,-0.17664648579957162
+E2,null,logp,pooled,3,-0.2984734959272102
+E2,null,logp,pooled,4,-0.22977475724409802
+E2,null,logp,pooled,5,0.6376873057512437
+E3,leakage,logp,pooled,1,0.24790180816418803
+E3,leakage,logp,pooled,2,0.1837406482267773
+E3,leakage,logp,pooled,3,0.24723563824445344
+E3,leakage,logp,pooled,4,0.3568853512600793
+E3,leakage,logp,pooled,5,0.01737187295400533
+E4,leakage,logp,pooled,1,0.20451914123162213
+E4,leakage,logp,pooled,2,0.20749818052991878
+E4,leakage,logp,pooled,3,0.26148907216032197
+E4,leakage,logp,pooled,4,0.2837504358270665
+E4,leakage,logp,pooled,5,0.05373257631092315
+E5,leakage,logp,pooled,1,0.3087641201715257
+E5,leakage,logp,pooled,2,0.40793265514705485
+E5,leakage,logp,pooled,3,0.40884414973267996
+E5,leakage,logp,pooled,4,0.44484831140746134
+E5,leakage,logp,pooled,5,0.05197612390232972
+E5 offset,null,logp,pooled,1,0.07410245046485216
+E5 offset,null,logp,pooled,2,-0.1639931560574424
+E5 offset,null,logp,pooled,3,-0.031480357660392366
+E5 offset,null,logp,pooled,4,0.001125739919086995
+E5 offset,null,logp,pooled,5,0.13881288618735899
+E5 minus E1,leakage,logp,pooled,1,0.13301611838637453
+E5 minus E1,leakage,logp,pooled,2,0.1945078983264618
+E5 minus E1,leakage,logp,pooled,3,0.305105742610314
+E5 minus E1,leakage,logp,pooled,4,0.3431604858031983
+E5 minus E1,leakage,logp,pooled,5,-0.5498939411857859
+E1,leakage,logp,class-balanced,1,0.1408239859166494
+E1,leakage,logp,class-balanced,2,0.15847033003218874
+E1,leakage,logp,class-balanced,3,0.10259496912636963
+E1,leakage,logp,class-balanced,4,0.07117828431851674
+E1,leakage,logp,class-balanced,5,0.7055471120923751
+E2,leakage,logp,class-balanced,1,0.21165809412727382
+E2,leakage,logp,class-balanced,2,0.23862630861043166
+E2,leakage,logp,class-balanced,3,0.15212850828196176
+E2,leakage,logp,class-balanced,4,0.10740631949711849
+E2,leakage,logp,class-balanced,5,1.0702060307313404
+E1,null,logp,class-balanced,1,-0.18040887130319672
+E1,null,logp,class-balanced,2,-0.27493342373099017
+E1,null,logp,class-balanced,3,-0.30576325804964233
+E1,null,logp,class-balanced,4,-0.3493021986683835
+E1,null,logp,class-balanced,5,0.5055564760220435
+E2,null,logp,class-balanced,1,-0.2801041542340551
+E2,null,logp,class-balanced,2,-0.4092432834114578
+E2,null,logp,class-balanced,3,-0.4497813605585661
+E2,null,logp,class-balanced,4,-0.498662398818218
+E2,null,logp,class-balanced,5,0.7672739242486932
+E3,leakage,logp,class-balanced,1,0.43884893157129706
+E3,leakage,logp,class-balanced,2,0.3396744929528507
+E3,leakage,logp,class-balanced,3,0.37561276913069197
+E3,leakage,logp,class-balanced,4,0.5152186403079064
+E3,leakage,logp,class-balanced,5,0.050941267528184564
+E4,leakage,logp,class-balanced,1,0.37834836915735837
+E4,leakage,logp,class-balanced,2,0.3488261761183081
+E4,leakage,logp,class-balanced,3,0.37125814649759503
+E4,leakage,logp,class-balanced,4,0.45432141734579573
+E4,leakage,logp,class-balanced,5,0.06785925615567867
+E5,leakage,logp,class-balanced,1,0.44854183382156565
+E5,leakage,logp,class-balanced,2,0.5780657516643823
+E5,leakage,logp,class-balanced,3,0.55746398465093
+E5,leakage,logp,class-balanced,4,0.6576112235714319
+E5,leakage,logp,class-balanced,5,0.05879371961369307
+E5 offset,null,logp,class-balanced,1,0.23281196170015028
+E5 offset,null,logp,class-balanced,2,-0.11231298232027064
+E5 offset,null,logp,class-balanced,3,-0.06357978508476983
+E5 offset,null,logp,class-balanced,4,-0.002412499881055506
+E5 offset,null,logp,class-balanced,5,0.12831294616261882
+E5 minus E1,leakage,logp,class-balanced,1,0.30771784790491624
+E5 minus E1,leakage,logp,class-balanced,2,0.4195954216321936
+E5 minus E1,leakage,logp,class-balanced,3,0.4548690155245603
+E5 minus E1,leakage,logp,class-balanced,4,0.5864329392529152
+E5 minus E1,leakage,logp,class-balanced,5,-0.646753392478682

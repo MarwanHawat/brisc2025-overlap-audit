@@ -1,0 +1,26 @@
+run,epoch used,epoch with three-class macro-F1,change in validation Dice
+FS1_B_flip_s1337,21,21,0.0
+FS1_Fm_flip_s1337,20,20,0.0
+FS1_X1_flip_s1337,27,27,0.0
+FS1_X2_flip_s1337,22,22,0.0
+FS1_full_flip_s1337,24,24,0.0
+FS2_B_flip_s2024,22,22,0.0
+FS2_Fm_flip_s2024,27,24,-0.0025791525840759277
+FS2_X1_flip_s2024,19,19,0.0
+FS2_X2_flip_s2024,22,22,0.0
+FS2_full_flip_s2024,19,19,0.0
+FS3_B_flip_s7,16,18,-0.0035955309867858887
+FS3_Fm_flip_s7,24,24,0.0
+FS3_X1_flip_s7,28,28,0.0
+FS3_X2_flip_s7,24,24,0.0
+FS3_full_flip_s7,28,28,0.0
+FS4_B_flip_s11,28,28,0.0
+FS4_Fm_flip_s11,27,27,0.0
+FS4_X1_flip_s11,27,27,0.0
+FS4_X2_flip_s11,21,21,0.0
+FS4_full_flip_s11,20,20,0.0
+FS5_B_flip_s42,22,22,0.0
+FS5_Fm_flip_s42,19,19,0.0
+FS5_X1_flip_s42,18,18,0.0
+FS5_X2_flip_s42,19,25,-0.003143608570098877
+FS5_full_flip_s42,16,16,0.0

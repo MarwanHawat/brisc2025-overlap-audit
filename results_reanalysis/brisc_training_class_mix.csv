@@ -1,0 +1,19 @@
+set,images,no tumor,share without tumor
+test,1000,140,0.14
+unlinked test images,198,138,0.697
+standard,4767,917,0.192
+clean,1332,915,0.687
+"crossover a, draw 1",3050,916,0.3
+"crossover b, draw 1",3049,916,0.3
+"crossover a, draw 2",3050,916,0.3
+"crossover b, draw 2",3049,916,0.3
+"crossover a, draw 3",3051,916,0.3
+"crossover b, draw 3",3048,916,0.301
+"crossover a, draw 4",3051,916,0.3
+"crossover b, draw 4",3048,916,0.301
+"crossover a, draw 5",3050,916,0.3
+"crossover b, draw 5",3049,916,0.3
+"crossover a, draw 6",3049,916,0.3
+"crossover b, draw 6",3050,916,0.3
+"crossover a, draw 7",3049,916,0.3
+"crossover b, draw 7",3050,916,0.3
