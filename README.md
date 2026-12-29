@@ -17,12 +17,44 @@ Of the 1,000 official BRISC 2025 test images, 802 have a relative in the trainin
 | Notebook | What it does |
 |---|---|
 | `BRISC_reanalysis_five_audits.ipynb` | Statistics, tables and figures of the article from the files in `data/`. No training. Start here. |
-| `BRISC_contamination_controlled_multitask_v6.ipynb` | Main notebook: data audit, groups of related images, training of the BRISC models with three seeds (second training, November and December 2026), and the frozen analysis. |
-| `BRISC_v7_addon_on_top_of_v6.ipynb` | Four more seeds, and the check of the epoch selection. |
-| `BRISC_v9_addon_on_top_of_v6.ipynb` | Crossover with redrawn halves (this includes version 8), and the figshare study. |
-| `BRISC_contamination_controlled_multitask_v3.ipynb`, `BRISC_round4_addendum.ipynb` | First training of October 2026, saved with its outputs. Its models and predictions were lost. The article gives its estimates in Table A2 only. |
+| `training/BRISC_contamination_controlled_multitask_v6.ipynb` | Main notebook: data audit, groups of related images, training of the BRISC models with three seeds (second training, November and December 2026), and the frozen analysis. |
+| `training/BRISC_v7_addon_on_top_of_v6.ipynb` | Four more seeds, and the check of the epoch selection. |
+| `training/BRISC_v9_addon_on_top_of_v6.ipynb` | Crossover with redrawn halves (this includes version 8), and the figshare study. |
+| `first_training_october/BRISC_contamination_controlled_multitask_v3.ipynb`, `first_training_october/BRISC_round4_addendum.ipynb` | First training of October 2026, saved with its outputs. Its models and predictions were lost. The article gives its estimates in Table A2 only. |
 
 The training notebooks run on Google Colab with a GPU and Google Drive, in the order v6, v7, v9. They were saved with their outputs. Some checks in v6, v7 and v9 are marked `[FAIL]`. They compare the second training with stored values of the first training or of an earlier draft, ask whether a repeated run is identical to the original, or count contrasts that do not exist for the added seeds. They do not point to an error in the analysis. The notebooks also hold analyses for other questions (network design, saliency maps, images from another source), which are not part of the article.
+
+## Quick start
+
+```bash
+git clone https://github.com/MarwanHawat/brisc2025-overlap-audit.git
+cd brisc2025-overlap-audit
+pip install -r requirements.txt
+jupyter notebook notebooks/BRISC_reanalysis_five_audits.ipynb
+```
+
+An overlap-free split in Python:
+
+```python
+import pandas as pd
+from sklearn.model_selection import GroupShuffleSplit   # pip install scikit-learn
+
+images = pd.read_csv("data/brisc_overlap_groups.csv")
+split = GroupShuffleSplit(n_splits=1, test_size=0.2, random_state=0)
+train, test = next(split.split(images, groups=images["group"]))
+```
+
+## Folders
+
+```
+data/                      per-image predictions, groups of related images, small tables
+figures/                   figures of the article and the example images behind Figure 2
+notebooks/                 re-analysis notebook (start here)
+  training/                notebooks that trained the models of the article
+  first_training_october/  notebooks of the first training
+results_frozen_analysis/   tables written by the training notebooks
+results_reanalysis/        tables written by the re-analysis notebook
+```
 
 ## Data files
 
