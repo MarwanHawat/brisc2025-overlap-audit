@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the article that this repository belongs to."
+title: "BRISC 2025 train-test overlap audit: code, per-image predictions and groups of related images"
+type: software
+license: MIT
+repository-code: "https://github.com/MarwanHawat/brisc2025-overlap-audit"
+authors:
+  - {family-names: Alhawat, given-names: Marwan}
+  - {family-names: Al Hassan, given-names: Ahmad}
+  - {family-names: Mouhamadou, given-names: Moctar}
+  - {family-names: Esper, given-names: Pascal}
+  - {family-names: Habib, given-names: Milia}
+  - {family-names: Hage-Diab, given-names: Ali}
+  - {family-names: Kanaan, given-names: Mohamad}
+  - {family-names: Diab, given-names: Ahmad}
