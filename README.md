@@ -26,7 +26,7 @@ The training notebooks run on Google Colab with a GPU and Google Drive, in the o
 
 ## Data files
 
-`data/` holds the per-image predictions of all 92 models of the study, the groups of related images, the randomized halves and a few small tables. `data/README.md` explains every file and column. `results_frozen_analysis/` holds the tables written by v7 and v9, and `results_reanalysis/` those written by the re-analysis notebook, which recomputes the former and stops if any value differs.
+`data/` holds the per-image predictions of all 110 models of the study, the groups of related images, the randomized halves and a few small tables. `data/README.md` explains every file and column. `results_frozen_analysis/` holds the tables written by v7 and v9, and `results_reanalysis/` those written by the re-analysis notebook, which recomputes the former and stops if any value differs.
 
 ## Data sources
 
